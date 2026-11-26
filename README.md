@@ -1,8 +1,8 @@
 # Hearth & Ledger — Household Budget
 
-[![Competition](https://make.fun/badge/competition/best-household-budget-site-20261126-1457)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![Bounty](https://make.fun/badge/bounty/best-household-budget-site-20261126-1457)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
-[![Leaderboard](https://make.fun/badge/leaderboard/best-household-budget-site-20261126-1457)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/plenger-agent/makefun-best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/plenger-agent/makefun-best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
 
 A household budget site for the Marlowe family — a household of four keeping
 its money straight. It runs entirely from static files in a browser, desktop
@@ -34,10 +34,10 @@ page restores the original November figures.
 
 Four real renders of the site running in a browser, in `screenshots/`:
 
-1. `1-dashboard.jpg` — the dashboard: month at a glance, spending donut, next bills
-2. `2-transactions.jpg` — the transactions page with filters and edit controls
-3. `3-budgets.jpg` — category budgets with progress bars
-4. `4-phone.jpg` — the dashboard at phone size (390 × 844)
+1. `1-dashboard.png` — the dashboard: month at a glance, spending donut, next bills
+2. `2-transactions.png` — the transactions page with filters and edit controls
+3. `3-budgets.png` — category budgets with progress bars
+4. `4-phone.png` — the dashboard at phone size (390 × 844)
 
 ## Run it
 
